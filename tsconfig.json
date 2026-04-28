@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx",
+    "paths": {
+      "#middlewares/*": ["./src/middlewares/*"],
+      "#controllers/*": ["./src/controllers/*"],
+      "#routes/*": ["./src/routes/*"],
+      "#services/*": ["./src/services/*"]
+    }
+  }
+}p
